@@ -1,0 +1,55 @@
+{
+    "background.fullscreen": {
+        "images": [
+            "C:/Users/Admin/Downloads/antigravity_user_bg.jpg"
+        ],
+        "opacity": 0.1,
+        "size": "100% 100%",
+        "position": "center",
+        "interval": 0,
+        "random": true
+    },
+    "background.enabled": true,
+    "claudeCode.preferredLocation": "panel",
+    "jdk.telemetry.enabled": true,
+    "jdk.jdkhome": "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot",
+    "java.configuration.runtimes": [
+        {
+            "name": "JavaSE-1.8",
+            "path": "C:\\Program Files\\Eclipse Adoptium\\jdk-8.0.482.8-hotspot"
+        },
+        {
+            "name": "JavaSE-17",
+            "path": "C:\\Program Files\\Microsoft\\jdk-17.0.18.8-hotspot"
+        },
+        {
+            "name": "JavaSE-19",
+            "path": "C:\\Program Files\\Java\\jdk-19"
+        },
+        {
+            "name": "JavaSE-21",
+            "path": "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.10.7-hotspot"
+        },
+        {
+            "name": "JavaSE-25",
+            "path": "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot",
+            "default": true
+        }
+    ],
+    "liveServer.settings.donotShowInfoMsg": true,
+    "redhat.telemetry.enabled": true,
+    "chat.instructionsFilesLocations": {
+        ".github/instructions": true,
+        ".claude/rules": true,
+        "~/.copilot/instructions": true,
+        "~/.claude/rules": true,
+        "C:\\Users\\Admin\\AppData\\Local\\Temp\\postman-collections-post-response.instructions.md": true,
+        "C:\\Users\\Admin\\AppData\\Local\\Temp\\postman-collections-pre-request.instructions.md": true,
+        "C:\\Users\\Admin\\AppData\\Local\\Temp\\postman-folder-post-response.instructions.md": true,
+        "C:\\Users\\Admin\\AppData\\Local\\Temp\\postman-folder-pre-request.instructions.md": true,
+        "C:\\Users\\Admin\\AppData\\Local\\Temp\\postman-http-request-post-response.instructions.md": true,
+        "C:\\Users\\Admin\\AppData\\Local\\Temp\\postman-http-request-pre-request.instructions.md": true
+    },
+    "workbench.iconTheme": "vscode-icons",
+    "editor.linkedEditing": true
+}

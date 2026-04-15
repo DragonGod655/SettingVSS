@@ -1,0 +1,5 @@
+# Folders and common files to ignore
+.vscode/
+*.log
+tmp/
+*.temp
